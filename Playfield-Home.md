@@ -1,0 +1,47 @@
+# Introduction
+
+  Throughout this Wiki I will show you what pieces go into this playfield and what each of them do. 
+I will also show photos and describe the process of implementing the components into the playfield. For 
+any code please refer to the code page as this wiki will not need code files to make sense. 
+
+# Parts
+
+* Plastic tubing
+* Vibration Sensors
+* Arduino Uno
+* DC Motor
+* DC Motor module
+* Abundance of Wires (M-F, F-F)
+* Electrical Tape
+* Cardboard
+
+
+
+# Purposes
+
+To simplify this, I'm going to go part by part. 
+
+## Plastic Tubing
+
+The plastic tubing's goal is the guide the marble from a hole it falls into, to a vibrations sensor with enough speed that the sesnsor can pick up on the marble. These are glued under each hole and lead to the tray. 
+
+## Vibration Sensors
+
+The are taped to the ends of the plastic tubes so that when a marble rolls out of a tube, it rolls directly over the sensor. This is how we know a point has been scored.
+
+## Arduino Uno
+
+This is what controls the DC Motor.
+
+## DC Motor & Module
+
+These are connected together then lead to the arduino for power and a speed setting. This way the turn rod of the motor can be conected to a wheel that turns on the top surface of the pinball playfield.
+
+
+
+# Implementation
+
+
+# Video Demonstartion
+
+[https://youtube.com/shorts/k1UpDjAmHrw](https://youtube.com/shorts/k1UpDjAmHrw)
