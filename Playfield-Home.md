@@ -48,7 +48,9 @@ To implement these components, we had to remove the main surface of the pinball 
 In this above photo you can see the entire set up under the play field. The tubes leading down from the holes with the vibration sensors
 at the end of each one.
 
+![https://github.com/ABendi101/Pinball-Play-Field/blob/main/IMG_3461.jpg](https://github.com/ABendi101/Pinball-Play-Field/blob/main/IMG_3461.jpg)
 
+In the photo you see up close how the vibraation sensors are taped and positioned on the end of the tubes. Once the marble rolls out it makes contact sensing a signal to the point system(See display section for this).
 
 # Video Demonstartion
 
