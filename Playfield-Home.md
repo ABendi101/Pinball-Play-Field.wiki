@@ -43,9 +43,14 @@ These are connected together then lead to the arduino for power and a speed sett
 
 To implement these components, we had to remove the main surface of the pinball machine so that we could glue and tape components underneath.
 
+![https://github.com/ABendi101/Pinball-Play-Field/blob/main/IMG_3460.jpg](https://github.com/ABendi101/Pinball-Play-Field/blob/main/IMG_3460.jpg)
+
+In this above photo you can see the entire set up under the play field. The tubes leading down from the holes with the vibration sensors
+at the end of each one.
 
 
 
 # Video Demonstartion
 
 [https://youtube.com/shorts/k1UpDjAmHrw](https://youtube.com/shorts/k1UpDjAmHrw)
+
