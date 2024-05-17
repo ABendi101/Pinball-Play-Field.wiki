@@ -31,7 +31,7 @@ The are taped to the ends of the plastic tubes so that when a marble rolls out o
 
 ## Arduino Uno
 
-This is what controls the DC Motor.
+This is what controls the DC Motor. See the DC Motor code if you want to implement. Straight forward default code.
 
 ## DC Motor & Module
 
