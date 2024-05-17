@@ -27,7 +27,7 @@ The plastic tubing's goal is the guide the marble from a hole it falls into, to 
 
 ## Vibration Sensors
 
-The are taped to the ends of the plastic tubes so that when a marble rolls out of a tube, it rolls directly over the sensor. This is how we know a point has been scored.
+The are taped to the ends of the plastic tubes so that when a marble rolls out of a tube, it rolls directly over the sensor. This is how we know a point has been scored. These vibration sensors are all powered, grounded, and outputed to a external arduino. This arduino then uses wireless communication to communicate with the display section of the project.
 
 ## Arduino Uno
 
@@ -42,6 +42,8 @@ These are connected together then lead to the arduino for power and a speed sett
 # Implementation
 
 To implement these components, we had to remove the main surface of the pinball machine so that we could glue and tape components underneath.
+
+
 
 
 # Video Demonstartion
