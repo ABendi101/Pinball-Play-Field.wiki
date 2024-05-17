@@ -41,6 +41,8 @@ These are connected together then lead to the arduino for power and a speed sett
 
 # Implementation
 
+To implement these components, we had to remove the main surface of the pinball machine so that we could glue and tape components underneath.
+
 
 # Video Demonstartion
 
