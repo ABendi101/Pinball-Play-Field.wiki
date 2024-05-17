@@ -1,4 +1,0 @@
-* Introduction
-* Parts
-* Purposes
-* Implementation
