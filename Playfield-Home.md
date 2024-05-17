@@ -4,6 +4,8 @@
 I will also show photos and describe the process of implementing the components into the playfield. For 
 any code please refer to the code page as this wiki will not need code files to make sense. 
 
+  On the play field as you will see in the demo, there is a spinning wheel, along with non moving obstacles. There are also 3 holes that score you points. The top two holes are 1 pointers and the wirl pool hole gaurded by the wheel get you the jackpot hole. The goal is to get to 5 points.
+
 # Parts
 
 * Plastic tubing
